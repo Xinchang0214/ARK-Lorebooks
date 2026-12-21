@@ -1,0 +1,17 @@
+{
+  "id": "3515184f-4c88-43fb-b974-744ba016228a",
+  "scriptName": "剧情管理器适配｜隐藏三标签",
+  "findRegex": "/<(guanliqi|jianjie|nianbiao)>[\\s\\S]*?<\\/\\1>/gi",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}
