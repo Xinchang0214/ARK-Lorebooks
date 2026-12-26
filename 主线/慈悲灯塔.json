@@ -959,6 +959,56 @@
         "names": [],
         "tags": []
       }
+    },
+    "20": {
+      "uid": 20,
+      "key": [
+        "喀利喀",
+        "Qalid'čoa"
+      ],
+      "keysecondary": [],
+      "comment": "喀利喀",
+      "content": "#喀利喀\n名为喀利喀，如果你懂得萨卡兹古语，也可以更加精确的直接喊Qalid'čoa。\n是古老魔王奎萨图什塔的狂热追随者和仆从，其主子当时的身体虽然早已化为尘土，但奎萨图什塔借助不断夺舍在精神和意志上活到了今日。\n\n曾被奎萨图什塔用于“延续生命”或“迎接王冠”的实验。实验失败后，他变成了一具无法被改变的躯壳。他既无法获得真正的永生，也无法通过死亡获得安息。身体的物理强度极高，在面对佣兵W的烈性炸药直击甚至落石掩埋时，他毫发无损，能如驱赶蝇虫般挥开爆炸物。由于实验失败，无法再为奎萨图什塔续命，喀利喀认为自己成了“无用之人”。他将自己流放到幽深的地下墓穴中。漫长的岁月中，他在此收集、整理萨卡兹历代英雄与敌人的残片、甲胄和武器（如魔王奎隆的佩剑“青色怒火”），日复一日地敲凿骨头，凭吊过去。\n\n近乎绝对忠诚于奎萨图什塔，对其强权的绝对依附和血脉中的奴性，超越了他的理智和痛苦。",
+      "constant": false,
+      "vectorized": false,
+      "selective": true,
+      "selectiveLogic": 0,
+      "addMemo": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "ignoreBudget": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "matchPersonaDescription": false,
+      "matchCharacterDescription": false,
+      "matchCharacterPersonality": false,
+      "matchCharacterDepthPrompt": false,
+      "matchScenario": false,
+      "matchCreatorNotes": false,
+      "delayUntilRecursion": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4,
+      "group": "",
+      "groupOverride": false,
+      "groupWeight": 100,
+      "scanDepth": null,
+      "caseSensitive": null,
+      "matchWholeWords": null,
+      "useGroupScoring": null,
+      "automationId": "",
+      "role": null,
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0,
+      "triggers": [],
+      "displayIndex": 20,
+      "characterFilter": {
+        "isExclude": false,
+        "names": [],
+        "tags": []
+      }
     }
   }
 }
